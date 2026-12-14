@@ -50,6 +50,8 @@ header{position:absolute;inset:0 0 auto;z-index:10}
 .nav{display:flex;align-items:center;justify-content:space-between;height:64px;border-bottom:1px solid var(--dline)}
 .logo{display:inline-flex;align-items:center;gap:8px;font-size:18px;font-weight:600;color:var(--dt1)}
 .logo img{display:block}
+.logo span{display:grid;line-height:1.2}
+.logo small{font-size:11px;font-weight:400;color:var(--dt3)}
 .nav ul{display:flex;gap:32px;list-style:none;color:var(--dt2);font-size:14px}
 .nav ul a{transition:color .15s var(--ease)}
 .nav ul a:hover{color:var(--dt1)}
@@ -145,7 +147,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--dline);padding-top:24px
 
 <header>
   <div class="wrap nav">
-    <a href="#" class="logo" aria-label="Marelétrica - início"><img src="icone.png" alt="" width="40" height="25">Marelétrica</a>
+    <a href="#" class="logo" aria-label="Marelétrica - início"><img src="icone.png" alt="" width="40" height="25"><span>Marelétrica<small>Marelétrica Instalações Elétricas e Hidráulicas</small></span></a>
     <ul>
       <li><a href="#servicos">Serviços</a></li>
       <li><a href="#sobre">Sobre</a></li>
