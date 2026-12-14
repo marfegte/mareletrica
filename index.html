@@ -72,8 +72,16 @@ header{position:absolute;inset:0 0 auto;z-index:10}
 @keyframes in{from{opacity:0;transform:translateY(8px)}}
 
 /* moment: 3D distribution board */
-.board{justify-self:end;width:100%;max-width:440px;height:auto;filter:drop-shadow(0 32px 48px rgba(0,0,0,.5))}
-@media(max-width:860px){.hero{min-height:0;padding:112px 0 64px}.hero .wrap{grid-template-columns:1fr;gap:48px}.board{justify-self:start}}
+.slides{position:relative;justify-self:end;width:100%;max-width:440px;aspect-ratio:871/1000}
+.slides img{position:absolute;left:0;width:100%;height:auto;opacity:0;animation:slide 20s infinite}
+.slides img:first-child{top:0;opacity:1}
+.slides img:not(:first-child){top:50%;transform:translateY(-50%);border-radius:16px;box-shadow:0 32px 64px rgba(0,0,0,.5)}
+.slides img:nth-child(2){animation-delay:5s}
+.slides img:nth-child(3){animation-delay:10s}
+.slides img:nth-child(4){animation-delay:15s}
+.board{filter:drop-shadow(0 32px 48px rgba(0,0,0,.5))}
+@keyframes slide{0%{opacity:0}4%,25%{opacity:1}29%,100%{opacity:0}}
+@media(max-width:860px){.hero{min-height:0;padding:112px 0 64px}.hero .wrap{grid-template-columns:1fr;gap:48px}.slides{justify-self:start}}
 
 /* sections */
 section{padding:96px 0}
@@ -172,7 +180,12 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--dline);padding-top:24px
       </div>
     </div>
 
-    <img class="board" src="quadro.webp" width="871" height="1000" fetchpriority="high" alt="Quadro de distribuição trifásico aberto, com disjuntor geral Steck, barramentos e duas colunas de disjuntores Steck">
+    <div class="slides">
+      <img class="board" src="quadro.webp" width="871" height="1000" fetchpriority="high" alt="Quadro de distribuição trifásico aberto, com disjuntor geral Steck, barramentos e duas colunas de disjuntores Steck">
+      <img src="servico-eletrica.webp" width="720" height="720" alt="Teto de galpão industrial com eletrocalhas perfuradas e eletrodutos descendo até os quadros elétricos">
+      <img src="servico-hidraulica.webp" width="720" height="720" alt="Barrilete na cobertura de um prédio, saindo de dois reservatórios, com um registro em cada coluna de distribuição">
+      <img src="servico-incendio.webp" width="720" height="720" alt="Casa de bomba de incêndio com bomba e motor elétrico, tubulação vermelha com registro e manômetro, e quadro elétrico de comando">
+    </div>
   </div>
 </section>
 
