@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Marelétrica | Instalações Elétricas e Hidráulicas em São Paulo e região</title>
-<meta name="description" content="Marelétrica: instalações elétricas, hidráulicas e de incêndio para indústrias, galpões e prédios em São Paulo e Todas as Cidades Próximas. Orçamento pelo WhatsApp.">
-<link rel="icon" type="image/png" href="favicon.png">
-<link rel="apple-touch-icon" href="icone.png">
+<meta name="description" content="Marelétrica: instalações elétricas, hidráulicas e de combate a incêndio para indústrias, galpões e edifícios em São Paulo e Todas as Cidades Próximas. Proposta pelo WhatsApp.">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/icone.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -43,7 +43,6 @@ h1,h2,h3{font-weight:500;line-height:1.1}
 
 /* signature: breaker label */
 .tag{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;line-height:16px;color:var(--t3)}
-.tag b{font-weight:500;padding:2px 6px;border-radius:4px;background:var(--t1);color:var(--accent)}
 
 /* header */
 header{position:absolute;inset:0 0 auto;z-index:10}
@@ -55,8 +54,8 @@ header{position:absolute;inset:0 0 auto;z-index:10}
 .nav ul{display:flex;gap:32px;list-style:none;color:var(--dt2);font-size:14px}
 .nav ul a{transition:color .15s var(--ease)}
 .nav ul a:hover{color:var(--dt1)}
-.nav .btn{height:36px;padding:0 16px;font-size:14px}
-@media(max-width:860px){.nav ul{display:none}}
+.menu{display:none;height:36px;padding:0 12px;border:1px solid rgba(238,240,245,.16);border-radius:8px;background:none;color:var(--dt1);font:inherit;font-size:14px;cursor:pointer}
+@media(max-width:860px){.menu{display:inline-flex;align-items:center}.nav ul{display:none}.nav ul.open{display:grid;gap:16px;position:absolute;top:64px;left:0;right:0;padding:16px 24px 24px;background:var(--d1);border-bottom:1px solid var(--dline);font-size:16px}}
 
 /* hero */
 .hero{background:var(--d1);color:var(--dt1);padding:160px 0 96px;min-height:100vh;display:flex;align-items:center}
@@ -65,17 +64,14 @@ header{position:absolute;inset:0 0 auto;z-index:10}
 .hero h1 span{color:var(--dt2)}
 .hero p{font-size:19px;line-height:30px;color:var(--dt2);max-width:36rem;margin-bottom:32px}
 .ctas{display:flex;gap:12px;flex-wrap:wrap}
-.meta{margin-top:40px;font-family:var(--mono);font-size:12px;color:var(--dt3)}
-.hero .tag{color:var(--dt3)}
-.hero .tag b{background:var(--accent);color:var(--t1)}
 .hero .wrap>div:first-child{animation:in .5s var(--ease) both}
 @keyframes in{from{opacity:0;transform:translateY(8px)}}
 
 /* moment: 3D distribution board */
-.slides{position:relative;justify-self:end;width:100%;max-width:440px;aspect-ratio:871/1000}
-.slides img{position:absolute;left:0;width:100%;height:auto;opacity:0;animation:slide 20s infinite}
-.slides img:first-child{top:0;opacity:1}
-.slides img:not(:first-child){top:50%;transform:translateY(-50%);border-radius:16px;box-shadow:0 32px 64px rgba(0,0,0,.5)}
+.slides{position:relative;justify-self:end;width:100%;max-width:440px;aspect-ratio:1}
+.slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;animation:slide 20s infinite}
+.slides img:first-child{opacity:1;object-fit:contain}
+.slides img:not(:first-child){border-radius:16px;box-shadow:0 32px 64px rgba(0,0,0,.5)}
 .slides img:nth-child(2){animation-delay:5s}
 .slides img:nth-child(3){animation-delay:10s}
 .slides img:nth-child(4){animation-delay:15s}
@@ -91,16 +87,15 @@ section{padding:96px 0}
 
 /* services */
 .services{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.svc{display:grid;grid-template-columns:24px 1fr;gap:12px;align-content:start;padding:32px}
+.svc{display:grid;align-content:start;padding:32px}
 .svc:first-child{padding-left:0}
 .svc:last-child{padding-right:0}
 .svc+.svc{border-left:1px solid var(--line)}
-.svc svg{width:18px;height:18px;margin-top:4px;stroke:var(--t3);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .svc h3{font-size:20px;margin-bottom:8px}
 .svc p{color:var(--t2)}
 .svc ul{list-style:none;margin-top:12px;display:grid;gap:4px;font-size:14px;color:var(--t3)}
 .svc li::before{content:"– "}
-.svc-img{grid-column:1/-1;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:12px;margin-bottom:12px}
+.svc-img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:12px;margin-bottom:20px}
 @media(max-width:860px){.services{grid-template-columns:1fr}.svc{padding:24px 0}.svc+.svc{border-left:0;border-top:1px solid var(--line)}}
 
 /* why */
@@ -117,7 +112,8 @@ section{padding:96px 0}
 .card h3{font-size:17px;margin-bottom:16px}
 .card dl{display:grid;gap:16px}
 .card dt{font-size:13px;color:var(--t3)}
-.card dd{font-family:var(--mono);font-size:14px}
+.card dd{font-size:15px}
+.card dd.num{font-family:var(--mono);font-size:14px}
 .card dd a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:860px){.why .wrap{grid-template-columns:1fr;gap:40px}}
 
@@ -130,21 +126,11 @@ section{padding:96px 0}
 @media(max-width:860px){.steps{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.steps{grid-template-columns:1fr}}
 
-/* contact */
-.cta{background:var(--d1);color:var(--dt1)}
-.cta .wrap{display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap}
-.cta h2{font-size:clamp(28px,3.4vw,40px);letter-spacing:-.02em;margin:16px 0 8px}
-.cta p{color:var(--dt2)}
-.cta .tag{color:var(--dt3)}
-.cta .tag b{background:var(--accent);color:var(--t1)}
-
 footer{background:var(--d0);color:var(--dt3);padding:48px 0 32px;font-size:14px}
 footer .wrap{display:grid;gap:24px}
-footer h4{color:var(--dt1);font-weight:500;margin-bottom:8px}
 footer .logo{display:flex;margin-bottom:8px}
 footer a:hover{color:var(--dt1)}
-footer .copy{grid-column:1/-1;border-top:1px solid var(--dline);padding-top:24px;font-family:var(--mono);font-size:12px}
-@media(max-width:860px){footer .wrap{grid-template-columns:1fr;gap:24px}}
+footer .copy{border-top:1px solid var(--dline);padding-top:24px;font-family:var(--mono);font-size:12px}
 
 .wa{position:fixed;right:24px;bottom:24px;z-index:20;width:56px;height:56px;border-radius:50%;background:#1faa59;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2);transition:background-color .15s var(--ease)}
 .wa:hover{background:#25c467}
@@ -156,8 +142,9 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--dline);padding-top:24px
 
 <header>
   <div class="wrap nav">
-    <a href="#" class="logo" aria-label="Marelétrica - início"><img src="icone.png" alt="" width="40" height="25"><span>Marelétrica<small>Instalações Elétricas e Hidráulicas</small></span></a>
-    <ul>
+    <a href="#" class="logo" aria-label="Marelétrica - início"><img src="img/icone.webp" alt="" width="40" height="25"><span>Marelétrica<small>Instalações Elétricas e Hidráulicas</small></span></a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <ul id="menu">
       <li><a href="#servicos">Serviços</a></li>
       <li><a href="#sobre">Quem Somos</a></li>
       <li><a href="#como">Como trabalhamos</a></li>
@@ -181,10 +168,10 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--dline);padding-top:24px
     </div>
 
     <div class="slides">
-      <img class="board" src="quadro.webp" width="871" height="1000" fetchpriority="high" alt="Quadro de distribuição trifásico aberto, com disjuntor geral Steck, barramentos e duas colunas de disjuntores Steck">
-      <img src="servico-eletrica.webp" width="720" height="720" alt="Teto de galpão industrial com eletrocalhas perfuradas e eletrodutos descendo até os quadros elétricos">
-      <img src="servico-hidraulica.webp" width="720" height="720" alt="Barrilete na cobertura de um prédio, saindo de dois reservatórios, com um registro em cada coluna de distribuição">
-      <img src="servico-incendio.webp" width="720" height="720" alt="Casa de bomba de incêndio com bomba e motor elétrico, tubulação vermelha com registro e manômetro, e quadro elétrico de comando">
+      <img class="board" src="img/quadro.webp" width="871" height="1000" fetchpriority="high" alt="Quadro de distribuição trifásico aberto, com disjuntor geral Steck, barramentos e duas colunas de disjuntores Steck">
+      <img src="img/servico-eletrica.webp" width="720" height="720" alt="Teto de galpão industrial com eletrocalhas perfuradas e eletrodutos descendo até os quadros elétricos">
+      <img src="img/servico-hidraulica.webp" width="720" height="720" alt="Barrilete na cobertura de um prédio, saindo de dois reservatórios, com um registro em cada coluna de distribuição">
+      <img src="img/servico-incendio.webp" width="720" height="720" alt="Casa de bomba de incêndio com bomba e motor elétrico, tubulação vermelha com registro e manômetro, e quadro elétrico de comando">
     </div>
   </div>
 </section>
@@ -193,13 +180,12 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--dline);padding-top:24px
   <div class="wrap">
     <div class="head">
       <span class="tag">Serviços</span>
-      <h2>Soluções completas em instalações prediais e industriais</h2>
+      <h2>Elétrica, hidráulica e incêndio executados por uma só equipe</h2>
       <p>Executamos as instalações elétricas, hidráulicas e de combate a incêndio de indústrias, galpões e edifícios, com uma única equipe técnica do início ao fim da obra</p>
     </div>
     <div class="services">
       <article class="svc">
-        <img class="svc-img" src="servico-eletrica.webp" width="720" height="720" loading="lazy" alt="Teto de galpão industrial com eletrocalhas perfuradas e eletrodutos descendo até os quadros elétricos">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>
+        <img class="svc-img" src="img/servico-eletrica.webp" width="720" height="720" loading="lazy" alt="Teto de galpão industrial com eletrocalhas perfuradas e eletrodutos descendo até os quadros elétricos">
         <div>
           <h3>Instalações elétricas</h3>
           <p>Montagem de infraestrutura elétrica aparente, com acabamento alinhado e preparada para manutenção</p>
@@ -207,8 +193,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--dline);padding-top:24px
         </div>
       </article>
       <article class="svc">
-        <img class="svc-img" src="servico-hidraulica.webp" width="720" height="720" loading="lazy" alt="Barrilete na cobertura de um prédio, saindo de dois reservatórios, com um registro em cada coluna de distribuição">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.7s6 6.6 6 11.3a6 6 0 0 1-12 0c0-4.7 6-11.3 6-11.3z"/></svg>
+        <img class="svc-img" src="img/servico-hidraulica.webp" width="720" height="720" loading="lazy" alt="Barrilete na cobertura de um prédio, saindo de dois reservatórios, com um registro em cada coluna de distribuição">
         <div>
           <h3>Instalações hidráulicas</h3>
           <p>Sistemas de água fria e esgoto, do reservatório aos pontos de consumo</p>
@@ -216,8 +201,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--dline);padding-top:24px
         </div>
       </article>
       <article class="svc">
-        <img class="svc-img" src="servico-incendio.webp" width="720" height="720" loading="lazy" alt="Casa de bomba de incêndio com bomba e motor elétrico, tubulação vermelha com registro e manômetro, e quadro elétrico de comando">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+        <img class="svc-img" src="img/servico-incendio.webp" width="720" height="720" loading="lazy" alt="Casa de bomba de incêndio com bomba e motor elétrico, tubulação vermelha com registro e manômetro, e quadro elétrico de comando">
         <div>
           <h3>Sistemas de incêndio</h3>
           <p>Instalação hidráulica e elétrica dos sistemas de prevenção e combate a incêndio</p>
@@ -232,7 +216,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--dline);padding-top:24px
   <div class="wrap">
     <div>
       <div class="head">
-        <span class="tag">Por que a Marelétrica</span>
+        <span class="tag">Quem Somos</span>
         <h2>Qualidade técnica em cada instalação</h2>
         <p>Em indústrias, galpões e prédios, a infraestrutura fica aparente e precisa ser segura, organizada e durável. Trabalhamos com rigor técnico, acabamento padronizado e total aderência ao projeto.</p>
       </div>
@@ -244,16 +228,16 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--dline);padding-top:24px
       </div>
     </div>
     <aside class="card">
-      <img class="brand" src="logo.png" alt="Marelétrica Instalações Elétricas e Hidráulicas" width="720" height="451">
+      <img class="brand" src="img/logo.webp" alt="Marelétrica Instalações Elétricas e Hidráulicas" width="480" height="301" loading="lazy">
       <h3>Dados da empresa</h3>
       <dl>
         <div><dt>Nome fantasia</dt><dd>Marelétrica Instalações Elétricas e Hidráulicas</dd></div>
-        <div><dt>CNPJ</dt><dd>36.748.768/0001-95</dd></div>
+        <div><dt>CNPJ</dt><dd class="num">36.748.768/0001-95</dd></div>
         <div><dt>Especialidades</dt><dd>Instalações elétricas, hidráulicas e de combate a incêndio</dd></div>
         <div><dt>Sede</dt><dd>Jardim Analândia, Itapecerica da Serra/SP</dd></div>
         <div><dt>Área de atendimento</dt><dd>São Paulo e Todas as Cidades Próximas</dd></div>
-        <div><dt>Em atividade desde</dt><dd>2020</dd></div>
-        <div><dt>Contato comercial</dt><dd><a href="https://wa.me/5511974617516" target="_blank" rel="noopener">WhatsApp (11) 97461-7516</a></dd></div>
+        <div><dt>Em atividade desde</dt><dd class="num">2020</dd></div>
+        <div><dt>Contato comercial</dt><dd class="num"><a href="https://wa.me/5511974617516" target="_blank" rel="noopener">WhatsApp (11) 97461-7516</a></dd></div>
       </dl>
     </aside>
   </div>
@@ -262,7 +246,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--dline);padding-top:24px
 <section id="como">
   <div class="wrap">
     <div class="head">
-      <span class="tag">Como funciona</span>
+      <span class="tag">Como trabalhamos</span>
       <h2>Como conduzimos cada obra</h2>
       <p>Um processo definido do primeiro contato à entrega, com escopo, prazo e responsabilidades claros em cada etapa</p>
     </div>
@@ -280,7 +264,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--dline);padding-top:24px
 <footer>
   <div class="wrap">
     <div>
-      <a href="#" class="logo"><img src="icone.png" alt="" width="40" height="25">Marelétrica</a>
+      <a href="#" class="logo"><img src="img/icone.webp" alt="" width="40" height="25">Marelétrica</a>
     </div>
     <p class="copy">© <span id="y">2026</span> Marelétrica Instalações Elétricas e Hidráulicas · CNPJ 36.748.768/0001-95 · Todos os direitos reservados</p>
   </div>
@@ -290,6 +274,12 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--dline);padding-top:24px
   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-.9.2-3.1-.7-2.6-1-4.3-3.7-4.4-3.9-.1-.2-1-1.4-1-2.7s.7-1.9 1-2.2c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>
 </a>
 
-<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+<script>
+document.getElementById('y').textContent = new Date().getFullYear();
+const m=document.querySelector('.menu'), l=document.getElementById('menu');
+const set=o=>{l.classList.toggle('open',o);m.setAttribute('aria-expanded',o)};
+m.addEventListener('click',()=>set(!l.classList.contains('open')));
+l.addEventListener('click',e=>{if(e.target.closest('a'))set(false)});
+</script>
 </body>
 </html>
