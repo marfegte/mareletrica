@@ -85,6 +85,7 @@ header{position:absolute;inset:0 0 auto;z-index:10}
 .win{display:block;width:10px;height:5px;border-radius:1px;background:#2f9e5b;box-shadow:inset 0 0 0 1px rgba(0,0,0,.2);animation:win 0s calc(.7s + var(--d) * .12s + .2s) both}
 .lev{display:block;position:relative;height:36px;width:calc(100% * (var(--n,1) - 1) / var(--n,1) + 12px);background:#cdd0d5;border-radius:3px;box-shadow:inset 0 1px 3px rgba(0,0,0,.3)}
 .lev::after{content:"";position:absolute;left:2px;right:2px;top:2px;height:16px;border-radius:2px;background:linear-gradient(#3a3f48,#23272e);box-shadow:0 1px 0 rgba(255,255,255,.15) inset;animation:on .35s var(--ease) calc(.7s + var(--d) * .12s) both}
+.mk{font-family:Arial,Helvetica,sans-serif;font-size:7px;line-height:8px;font-weight:700;color:#d2232a}
 .dev b{font-family:var(--mono);font-size:9px;line-height:12px;font-weight:500;color:#2a2e35}
 .test{position:absolute;top:5px;right:6px;width:8px;height:8px;border-radius:2px;background:var(--accent);box-shadow:inset 0 -1px 0 rgba(0,0,0,.25)}
 .dps .body{background:linear-gradient(#eceef0,#dadde1)}
@@ -194,24 +195,24 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--dline);padding-top:24px
       <p class="meta">CNPJ 36.748.768/0001-95 · desde 2020</p>
     </div>
 
-    <div class="board" role="img" aria-label="Quadro de distribuição montado pela Marelétrica, com disjuntor geral, DR, protetor de surto e seis circuitos identificados">
+    <div class="board" role="img" aria-label="Quadro de distribuição montado pela Marelétrica, com disjuntores Steck: geral, DR, protetor de surto e seis circuitos identificados">
       <div class="cover">
         <div class="plate"><span>QDC 01 · 127/220 V</span><span>Marelétrica</span></div>
         <div class="lbl"><span style="--n:2">Geral</span><span style="--n:4">DR 30mA</span><span style="--n:2">DPS</span><span style="--n:2"></span></div>
         <div class="row">
-          <div class="dev " style="--n:2;--d:0"><span class="tm"></span><span class="body"><em class="win"></em><i class="lev"></i><b>C63</b></span><span class="tm"></span></div>
-          <div class="dev dr" style="--n:4;--d:1"><span class="tm"></span><span class="body"><em class="win"></em><span class="test"></span><i class="lev"></i><b>40A</b></span><span class="tm"></span></div>
-          <div class="dev dps" style="--n:2;--d:2"><span class="tm"></span><span class="body"><em class="win"></em><b>DPS</b><b>20kA</b></span><span class="tm"></span></div>
+          <div class="dev " style="--n:2;--d:0"><span class="tm"></span><span class="body"><em class="win"></em><span class="mk">steck</span><i class="lev"></i><b>C63</b></span><span class="tm"></span></div>
+          <div class="dev dr" style="--n:4;--d:1"><span class="tm"></span><span class="body"><em class="win"></em><span class="mk">steck</span><span class="test"></span><i class="lev"></i><b>40A</b></span><span class="tm"></span></div>
+          <div class="dev dps" style="--n:2;--d:2"><span class="tm"></span><span class="body"><em class="win"></em><span class="mk">steck</span><b>DPS</b><b>20kA</b></span><span class="tm"></span></div>
           <div class="blank" style="--n:2"></div>
         </div>
         <div class="lbl"><span style="--n:2">C1</span><span style="--n:1">C2</span><span style="--n:1">C3</span><span style="--n:1">C4</span><span style="--n:2">C5</span><span style="--n:1">C6</span><span style="--n:2">Reserva</span></div>
         <div class="row">
-          <div class="dev " style="--n:2;--d:3"><span class="tm"></span><span class="body"><em class="win"></em><i class="lev"></i><b>C40</b></span><span class="tm"></span></div>
-          <div class="dev " style="--n:1;--d:4"><span class="tm"></span><span class="body"><em class="win"></em><i class="lev"></i><b>C10</b></span><span class="tm"></span></div>
-          <div class="dev " style="--n:1;--d:5"><span class="tm"></span><span class="body"><em class="win"></em><i class="lev"></i><b>C20</b></span><span class="tm"></span></div>
-          <div class="dev " style="--n:1;--d:6"><span class="tm"></span><span class="body"><em class="win"></em><i class="lev"></i><b>C20</b></span><span class="tm"></span></div>
-          <div class="dev " style="--n:2;--d:7"><span class="tm"></span><span class="body"><em class="win"></em><i class="lev"></i><b>C20</b></span><span class="tm"></span></div>
-          <div class="dev " style="--n:1;--d:8"><span class="tm"></span><span class="body"><em class="win"></em><i class="lev"></i><b>C16</b></span><span class="tm"></span></div>
+          <div class="dev " style="--n:2;--d:3"><span class="tm"></span><span class="body"><em class="win"></em><span class="mk">steck</span><i class="lev"></i><b>C40</b></span><span class="tm"></span></div>
+          <div class="dev " style="--n:1;--d:4"><span class="tm"></span><span class="body"><em class="win"></em><span class="mk">steck</span><i class="lev"></i><b>C10</b></span><span class="tm"></span></div>
+          <div class="dev " style="--n:1;--d:5"><span class="tm"></span><span class="body"><em class="win"></em><span class="mk">steck</span><i class="lev"></i><b>C20</b></span><span class="tm"></span></div>
+          <div class="dev " style="--n:1;--d:6"><span class="tm"></span><span class="body"><em class="win"></em><span class="mk">steck</span><i class="lev"></i><b>C20</b></span><span class="tm"></span></div>
+          <div class="dev " style="--n:2;--d:7"><span class="tm"></span><span class="body"><em class="win"></em><span class="mk">steck</span><i class="lev"></i><b>C20</b></span><span class="tm"></span></div>
+          <div class="dev " style="--n:1;--d:8"><span class="tm"></span><span class="body"><em class="win"></em><span class="mk">steck</span><i class="lev"></i><b>C16</b></span><span class="tm"></span></div>
           <div class="blank" style="--n:2"></div>
         </div>
         <div class="legend">
