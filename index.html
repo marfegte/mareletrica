@@ -42,7 +42,7 @@ header.solid{background:rgba(11,27,51,.95);backdrop-filter:blur(8px);box-shadow:
 .hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(to bottom,#000,transparent)}
 .hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:center}
 .tag{display:inline-flex;gap:8px;align-items:center;background:rgba(255,194,26,.12);color:var(--yellow);border:1px solid rgba(255,194,26,.3);padding:7px 15px;border-radius:999px;font-size:.88rem;font-weight:600;margin-bottom:24px}
-.hero h1{font-size:clamp(2.4rem,5.4vw,4.2rem);font-weight:900;letter-spacing:-1.5px;margin-bottom:22px}
+.hero h1{font-size:clamp(2rem,5.4vw,4.2rem);overflow-wrap:anywhere;font-weight:900;letter-spacing:-1.5px;margin-bottom:22px}
 .hero h1 em{font-style:normal;color:var(--yellow)}
 .hero p{font-size:1.15rem;color:#bfcae0;max-width:540px;margin-bottom:36px}
 .ctas{display:flex;gap:14px;flex-wrap:wrap}
@@ -51,7 +51,8 @@ header.solid{background:rgba(11,27,51,.95);backdrop-filter:blur(8px);box-shadow:
 .stats{display:flex;gap:40px;margin-top:52px;flex-wrap:wrap}
 .stats b{display:block;font-family:Archivo;font-size:2rem;color:#fff}
 .stats small{color:#93a1bd}
-@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.bolt{max-width:200px;grid-row:1}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.bolt{max-width:130px;grid-row:1}}
+@media(max-width:520px){.nav .btn{display:none}.hero{padding-top:120px}.stats{gap:24px}}
 
 /* sections */
 section{padding:100px 0}
@@ -111,7 +112,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid #1a2a44;padding-top:22px;marg
 
 <header id="top">
   <div class="wrap nav">
-    <a href="#" class="logo" aria-label="Marelétrica - início"><i><svg viewBox="0 0 24 24"><path d="M14 2 5 14h6l-1.5 8L19 10h-6z"/></svg></i>Mar<span>elétrica</span></a>
+    <a href="#" class="logo" aria-label="Marelétrica - início"><i><svg viewBox="0 0 24 24"><path d="M14 2 5 14h6l-1.5 8L19 10h-6z"/></svg></i><b>Mar<span>elétrica</span></b></a>
     <ul>
       <li><a href="#servicos">Serviços</a></li>
       <li><a href="#sobre">Sobre</a></li>
@@ -239,7 +240,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid #1a2a44;padding-top:22px;marg
 <footer>
   <div class="wrap">
     <div>
-      <a href="#" class="logo"><i><svg viewBox="0 0 24 24"><path d="M14 2 5 14h6l-1.5 8L19 10h-6z"/></svg></i>Mar<span>elétrica</span></a>
+      <a href="#" class="logo"><i><svg viewBox="0 0 24 24"><path d="M14 2 5 14h6l-1.5 8L19 10h-6z"/></svg></i><b>Mar<span>elétrica</span></b></a>
       <p style="margin-top:14px;max-width:360px">Instalações elétricas, hidráulicas, pintura e alvenaria em Itapecerica da Serra e região.</p>
     </div>
     <div><h4>Serviços</h4><p>Elétrica<br>Hidráulica e gás<br>Pintura<br>Alvenaria</p></div>
