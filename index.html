@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Marelétrica | Instalações Elétricas e Hidráulicas em Itapecerica da Serra</title>
-<meta name="description" content="Marelétrica: instalação e manutenção elétrica, hidráulica e de gás em Itapecerica da Serra e região. Orçamento pelo WhatsApp.">
+<meta name="description" content="Marelétrica: instalações elétricas, hidráulicas e de incêndio para indústrias, galpões e prédios em Itapecerica da Serra e região. Orçamento pelo WhatsApp.">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="icone.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -80,16 +80,17 @@ section{padding:96px 0}
 .head p{color:var(--t2);font-size:17px}
 
 /* services */
-.services{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid var(--line)}
-.svc{display:grid;grid-template-columns:24px 1fr;gap:12px;padding:32px 32px 32px 0;border-bottom:1px solid var(--line)}
-.svc:nth-child(odd){border-right:1px solid var(--line)}
-.svc:nth-child(even){padding-left:32px}
+.services{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.svc{display:grid;grid-template-columns:24px 1fr;gap:12px;align-content:start;padding:32px}
+.svc:first-child{padding-left:0}
+.svc:last-child{padding-right:0}
+.svc+.svc{border-left:1px solid var(--line)}
 .svc svg{width:18px;height:18px;margin-top:4px;stroke:var(--t3);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .svc h3{font-size:20px;margin-bottom:8px}
 .svc p{color:var(--t2)}
 .svc ul{list-style:none;margin-top:12px;display:grid;gap:4px;font-size:14px;color:var(--t3)}
 .svc li::before{content:"– "}
-@media(max-width:760px){.services{grid-template-columns:1fr}.svc,.svc:nth-child(even){padding:24px 0;border-right:0}}
+@media(max-width:860px){.services{grid-template-columns:1fr}.svc{padding:24px 0}.svc+.svc{border-left:0;border-top:1px solid var(--line)}}
 
 /* why */
 .why{background:var(--l1);border-block:1px solid var(--line)}
@@ -159,8 +160,8 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--dline);padding-top:24px
   <div class="wrap">
     <div>
       <span class="tag"><b>C0</b>Itapecerica da Serra e região</span>
-      <h1>Eletricista e encanador <span>para sua casa ou comércio</span></h1>
-      <p>Instalação e manutenção elétrica, hidráulica e de gás para casas e comércios. Uma equipe só, do quadro de luz à caixa d'água</p>
+      <h1>Elétrica, hidráulica e incêndio <span>para indústrias, galpões e prédios</span></h1>
+      <p>Infraestrutura elétrica aparente, água fria e esgoto, tubulação e alarme de incêndio. Uma equipe só, da eletrocalha ao barrilete</p>
       <div class="ctas">
         <a class="btn btn-p" href="https://wa.me/5511974617516?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-.9.2-3.1-.7-2.6-1-4.3-3.7-4.4-3.9-.1-.2-1-1.4-1-2.7s.7-1.9 1-2.2c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>
@@ -179,24 +180,32 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--dline);padding-top:24px
   <div class="wrap">
     <div class="head">
       <span class="tag"><b>C1</b>Serviços</span>
-      <h2>Do quadro de luz à caixa d'água</h2>
-      <p>Elétrica, hidráulica e gás com a mesma equipe, sem precisar chamar vários profissionais</p>
+      <h2>Da eletrocalha ao barrilete</h2>
+      <p>Elétrica, hidráulica e sistema de incêndio com a mesma equipe, sem precisar chamar vários profissionais</p>
     </div>
     <div class="services">
       <article class="svc">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>
         <div>
           <h3>Instalações elétricas</h3>
-          <p>Instalação e manutenção para residências, comércios e condomínios</p>
-          <ul><li>Quadros de distribuição e disjuntores</li><li>Tomadas, iluminação e chuveiros</li><li>Padrão de entrada e aterramento</li></ul>
+          <p>Infraestrutura elétrica aparente para indústrias, galpões e prédios</p>
+          <ul><li>Eletrodutos e eletrocalhas</li><li>Quadros de distribuição</li><li>Instalações em galpões e áreas industriais</li></ul>
         </div>
       </article>
       <article class="svc">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.7s6 6.6 6 11.3a6 6 0 0 1-12 0c0-4.7 6-11.3 6-11.3z"/></svg>
         <div>
-          <h3>Hidráulica e gás</h3>
-          <p>Instalações hidráulicas, sanitárias e de gás, sem vazamentos</p>
-          <ul><li>Encanamento e caixas d'água</li><li>Caça-vazamentos e desentupimento</li><li>Ponto e tubulação de gás</li></ul>
+          <h3>Instalações hidráulicas</h3>
+          <p>Água fria e esgoto, da caixa d'água até as louças</p>
+          <ul><li>Tubulação de água fria</li><li>Rede de esgoto</li><li>Caixa d'água e barrilete</li><li>Instalação de louças</li></ul>
+        </div>
+      </article>
+      <article class="svc">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+        <div>
+          <h3>Sistemas de incêndio</h3>
+          <p>A parte hidráulica e a parte elétrica do sistema de bombeiro</p>
+          <ul><li>Tubulação de combate a incêndio</li><li>Sistema de alarme de incêndio</li></ul>
         </div>
       </article>
     </div>
@@ -250,7 +259,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--dline);padding-top:24px
   <div class="wrap">
     <div>
       <span class="tag"><b>C4</b>Contato</span>
-      <h2>Precisa de um eletricista ou encanador?</h2>
+      <h2>Tem uma obra elétrica ou hidráulica pela frente?</h2>
       <p>Atendemos Itapecerica da Serra e região. Orçamento sem compromisso pelo WhatsApp</p>
     </div>
     <a class="btn btn-p" href="https://wa.me/5511974617516?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener">Chamar no WhatsApp (11) 97461-7516</a>
@@ -262,9 +271,9 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--dline);padding-top:24px
   <div class="wrap">
     <div>
       <a href="#" class="logo"><img src="icone.png" alt="" width="40" height="25">Marelétrica</a>
-      <p>Instalações elétricas, hidráulicas e de gás em Itapecerica da Serra e região</p>
+      <p>Instalações elétricas, hidráulicas e de incêndio em Itapecerica da Serra e região</p>
     </div>
-    <div><h4>Serviços</h4><p>Elétrica<br>Hidráulica e gás</p></div>
+    <div><h4>Serviços</h4><p>Elétrica<br>Hidráulica<br>Sistemas de incêndio</p></div>
     <div><h4>Contato</h4><p><a href="https://wa.me/5511974617516" target="_blank" rel="noopener">WhatsApp (11) 97461-7516</a><br>Itapecerica da Serra/SP</p></div>
     <p class="copy">© <span id="y">2026</span> Marelétrica Instalações Elétricas e Hidráulicas – ME · CNPJ 36.748.768/0001-95</p>
   </div>
