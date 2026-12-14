@@ -69,31 +69,8 @@ header{position:absolute;inset:0 0 auto;z-index:10}
 .hero .wrap>div:first-child{animation:in .5s var(--ease) both}
 @keyframes in{from{opacity:0;transform:translateY(8px)}}
 
-/* moment: distribution board, energizes once on load */
-.board{justify-self:end;width:100%;max-width:420px;background:linear-gradient(160deg,#dfe2e6,#c3c8cf);border-radius:12px;padding:12px;color:var(--t1);box-shadow:0 40px 80px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.6)}
-.cover{--s:radial-gradient(circle,#a9aeb6 0 2px,transparent 2.5px);background:var(--s) 4px 4px/12px 12px no-repeat,var(--s) calc(100% - 4px) 4px/12px 12px no-repeat,var(--s) 4px calc(100% - 4px)/12px 12px no-repeat,var(--s) calc(100% - 4px) calc(100% - 4px)/12px 12px no-repeat,#f2f3f5;border-radius:6px;padding:20px 16px 16px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.06)}
-.plate{display:flex;justify-content:space-between;font-family:var(--mono);font-size:10px;color:var(--t3);margin-bottom:12px}
-.lbl,.row{display:grid;grid-template-columns:repeat(10,1fr);gap:2px}
-.lbl{margin-bottom:4px}
-.lbl span:empty{visibility:hidden}
-.lbl span{background:#fff;border:1px solid rgba(17,24,39,.12);border-radius:2px;font-family:var(--mono);font-size:9px;line-height:16px;text-align:center;white-space:nowrap;overflow:hidden}
-.row{background:#1b1f27;border-radius:3px;padding:6px 4px;margin-bottom:16px}
-.lbl span,.dev,.blank{grid-column:span var(--n,1)}
-.dev{height:116px;display:flex;flex-direction:column;background:linear-gradient(90deg,#e4e4e0,#fbfbf9 30%,#f4f4f1 70%,#dfdfdb);border-radius:2px}
-.tm{height:18px;background:radial-gradient(circle,#8c929b 0 2.5px,#c6c9ce 3px 4.5px,transparent 5px) center/calc(100% / var(--n,1)) 100% repeat-x}
-.body{flex:1;margin:0 2px;background:linear-gradient(#f8f8f6,#e7e7e3);border-radius:2px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08),0 1px 2px rgba(0,0,0,.12);display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:6px 0;position:relative}
-.win{display:block;width:10px;height:5px;border-radius:1px;background:#2f9e5b;box-shadow:inset 0 0 0 1px rgba(0,0,0,.2);animation:win 0s calc(.7s + var(--d) * .12s + .2s) both}
-.lev{display:block;position:relative;height:36px;width:calc(100% * (var(--n,1) - 1) / var(--n,1) + 12px);background:#cdd0d5;border-radius:3px;box-shadow:inset 0 1px 3px rgba(0,0,0,.3)}
-.lev::after{content:"";position:absolute;left:2px;right:2px;top:2px;height:16px;border-radius:2px;background:linear-gradient(#3a3f48,#23272e);box-shadow:0 1px 0 rgba(255,255,255,.15) inset;animation:on .35s var(--ease) calc(.7s + var(--d) * .12s) both}
-.dev b{font-family:var(--mono);font-size:9px;line-height:12px;font-weight:500;color:#2a2e35}
-.test{position:absolute;top:5px;right:6px;width:8px;height:8px;border-radius:2px;background:var(--accent);box-shadow:inset 0 -1px 0 rgba(0,0,0,.25)}
-.dps .body{background:linear-gradient(#eceef0,#dadde1)}
-.dps .win{height:12px}
-.blank{height:116px;background:#e6e7ea;border-radius:2px;box-shadow:inset 0 1px 2px rgba(0,0,0,.25)}
-.legend{display:grid;grid-template-columns:1fr 1fr;gap:4px 16px;border-top:1px solid var(--line);padding-top:12px;font-family:var(--mono);font-size:10px;line-height:14px;color:var(--t2)}
-.legend span b{font-weight:500;color:var(--t1)}
-@keyframes on{from{transform:translateY(16px)}}
-@keyframes win{from{background:#c9473f}}
+/* moment: 3D distribution board */
+.board{justify-self:end;width:100%;max-width:480px;height:auto;border-radius:16px;box-shadow:0 40px 80px rgba(0,0,0,.5)}
 @media(max-width:860px){.hero{min-height:0;padding:112px 0 64px}.hero .wrap{grid-template-columns:1fr;gap:48px}.board{justify-self:start}}
 
 /* sections */
@@ -194,33 +171,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--dline);padding-top:24px
       <p class="meta">CNPJ 36.748.768/0001-95 · desde 2020</p>
     </div>
 
-    <div class="board" role="img" aria-label="Quadro de distribuição montado pela Marelétrica, com disjuntor geral, DR, protetor de surto e seis circuitos identificados">
-      <div class="cover">
-        <div class="plate"><span>QDC 01 · 127/220 V</span><span>Marelétrica</span></div>
-        <div class="lbl"><span style="--n:2">Geral</span><span style="--n:4">DR 30mA</span><span style="--n:2">DPS</span><span style="--n:2"></span></div>
-        <div class="row">
-          <div class="dev " style="--n:2;--d:0"><span class="tm"></span><span class="body"><em class="win"></em><i class="lev"></i><b>C63</b></span><span class="tm"></span></div>
-          <div class="dev dr" style="--n:4;--d:1"><span class="tm"></span><span class="body"><em class="win"></em><span class="test"></span><i class="lev"></i><b>40A</b></span><span class="tm"></span></div>
-          <div class="dev dps" style="--n:2;--d:2"><span class="tm"></span><span class="body"><em class="win"></em><b>DPS</b><b>20kA</b></span><span class="tm"></span></div>
-          <div class="blank" style="--n:2"></div>
-        </div>
-        <div class="lbl"><span style="--n:2">C1</span><span style="--n:1">C2</span><span style="--n:1">C3</span><span style="--n:1">C4</span><span style="--n:2">C5</span><span style="--n:1">C6</span><span style="--n:2">Reserva</span></div>
-        <div class="row">
-          <div class="dev " style="--n:2;--d:3"><span class="tm"></span><span class="body"><em class="win"></em><i class="lev"></i><b>C40</b></span><span class="tm"></span></div>
-          <div class="dev " style="--n:1;--d:4"><span class="tm"></span><span class="body"><em class="win"></em><i class="lev"></i><b>C10</b></span><span class="tm"></span></div>
-          <div class="dev " style="--n:1;--d:5"><span class="tm"></span><span class="body"><em class="win"></em><i class="lev"></i><b>C20</b></span><span class="tm"></span></div>
-          <div class="dev " style="--n:1;--d:6"><span class="tm"></span><span class="body"><em class="win"></em><i class="lev"></i><b>C20</b></span><span class="tm"></span></div>
-          <div class="dev " style="--n:2;--d:7"><span class="tm"></span><span class="body"><em class="win"></em><i class="lev"></i><b>C20</b></span><span class="tm"></span></div>
-          <div class="dev " style="--n:1;--d:8"><span class="tm"></span><span class="body"><em class="win"></em><i class="lev"></i><b>C16</b></span><span class="tm"></span></div>
-          <div class="blank" style="--n:2"></div>
-        </div>
-        <div class="legend">
-          <span><b>C1</b> Chuveiro</span><span><b>C4</b> Tomadas cozinha</span>
-          <span><b>C2</b> Iluminação</span><span><b>C5</b> Ar-condicionado</span>
-          <span><b>C3</b> Tomadas sala</span><span><b>C6</b> Bomba d'água</span>
-        </div>
-      </div>
-    </div>
+    <img class="board" src="quadro.webp" width="1000" height="1000" fetchpriority="high" alt="Quadro de distribuição montado com disjuntor geral, protetores de surto, DR e circuitos, com a fiação organizada por cores">
   </div>
 </section>
 
