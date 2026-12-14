@@ -92,7 +92,7 @@ section{padding:96px 0}
 .svc p{color:var(--t2)}
 .svc ul{list-style:none;margin-top:12px;display:grid;gap:4px;font-size:14px;color:var(--t3)}
 .svc li::before{content:"– "}
-.svc-img{grid-column:1/-1;width:100%;max-width:280px;height:auto;margin:0 auto 8px}
+.svc-img{grid-column:1/-1;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:12px;margin-bottom:12px}
 @media(max-width:860px){.services{grid-template-columns:1fr}.svc{padding:24px 0}.svc+.svc{border-left:0;border-top:1px solid var(--line)}}
 
 /* why */
@@ -185,7 +185,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--dline);padding-top:24px
     </div>
     <div class="services">
       <article class="svc">
-        <img class="svc-img" src="servico-eletrica.webp" width="640" height="640" loading="lazy" alt="Eletrocalha perfurada suspensa com eletrodutos galvanizados e caixa de passagem">
+        <img class="svc-img" src="servico-eletrica.webp" width="720" height="720" loading="lazy" alt="Teto de galpão industrial com eletrocalhas perfuradas e eletrodutos descendo até os quadros elétricos">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>
         <div>
           <h3>Instalações elétricas</h3>
@@ -194,7 +194,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--dline);padding-top:24px
         </div>
       </article>
       <article class="svc">
-        <img class="svc-img" src="servico-hidraulica.webp" width="640" height="640" loading="lazy" alt="Barrilete de PVC com registros saindo da caixa d'água e tubulação de esgoto">
+        <img class="svc-img" src="servico-hidraulica.webp" width="720" height="720" loading="lazy" alt="Barrilete na cobertura de um prédio, saindo de dois reservatórios, com um registro em cada coluna de distribuição">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.7s6 6.6 6 11.3a6 6 0 0 1-12 0c0-4.7 6-11.3 6-11.3z"/></svg>
         <div>
           <h3>Instalações hidráulicas</h3>
@@ -203,7 +203,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--dline);padding-top:24px
         </div>
       </article>
       <article class="svc">
-        <img class="svc-img" src="servico-incendio.webp" width="640" height="640" loading="lazy" alt="Tubulação de incêndio vermelha com registro, manômetro, acionador manual e sirene de alarme">
+        <img class="svc-img" src="servico-incendio.webp" width="720" height="720" loading="lazy" alt="Rede de hidrantes vermelha em galpão, com abrigo de mangueira, acionador manual e sirene de alarme">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
         <div>
           <h3>Sistemas de incêndio</h3>
