@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Marelétrica | Instalações Elétricas e Hidráulicas em Itapecerica da Serra</title>
 <meta name="description" content="Marelétrica: instalação e manutenção elétrica, hidráulica, gás, pintura e alvenaria em Itapecerica da Serra e região. Orçamento pelo WhatsApp.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23f5b800'/><path d='M58 12 26 56h22l-6 32 32-44H52z' fill='%23111827'/></svg>">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="icone.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -47,7 +48,8 @@ h1,h2,h3{font-weight:500;line-height:1.1}
 /* header */
 header{position:absolute;inset:0 0 auto;z-index:10}
 .nav{display:flex;align-items:center;justify-content:space-between;height:64px;border-bottom:1px solid var(--dline)}
-.logo{font-size:18px;font-weight:600;color:var(--dt1)}
+.logo{display:inline-flex;align-items:center;gap:8px;font-size:18px;font-weight:600;color:var(--dt1)}
+.logo img{display:block}
 .nav ul{display:flex;gap:32px;list-style:none;color:var(--dt2);font-size:14px}
 .nav ul a{transition:color .15s var(--ease)}
 .nav ul a:hover{color:var(--dt1)}
@@ -114,6 +116,7 @@ section{padding:96px 0}
 .checks b{font-weight:500;display:block}
 .checks span{color:var(--t2)}
 .card{background:var(--l0);border:1px solid var(--line);border-radius:16px;padding:24px}
+.card .brand{display:block;width:100%;max-width:240px;height:auto;margin:8px auto 24px}
 .card h3{font-size:17px;margin-bottom:16px}
 .card dl{display:grid;gap:16px}
 .card dt{font-size:13px;color:var(--t3)}
@@ -140,7 +143,7 @@ section{padding:96px 0}
 footer{background:var(--d0);color:var(--dt3);padding:48px 0 32px;font-size:14px}
 footer .wrap{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}
 footer h4{color:var(--dt1);font-weight:500;margin-bottom:8px}
-footer .logo{display:block;margin-bottom:8px}
+footer .logo{display:flex;margin-bottom:8px}
 footer a:hover{color:var(--dt1)}
 footer .copy{grid-column:1/-1;border-top:1px solid var(--dline);padding-top:24px;font-family:var(--mono);font-size:12px}
 @media(max-width:860px){footer .wrap{grid-template-columns:1fr;gap:24px}}
@@ -155,7 +158,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--dline);padding-top:24px
 
 <header>
   <div class="wrap nav">
-    <a href="#" class="logo" aria-label="Marelétrica - início">Marelétrica</a>
+    <a href="#" class="logo" aria-label="Marelétrica - início"><img src="icone.png" alt="" width="40" height="25">Marelétrica</a>
     <ul>
       <li><a href="#servicos">Serviços</a></li>
       <li><a href="#sobre">Sobre</a></li>
@@ -262,6 +265,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--dline);padding-top:24px
       </div>
     </div>
     <aside class="card">
+      <img class="brand" src="logo.png" alt="Marelétrica Instalações Elétricas e Hidráulicas" width="720" height="451">
       <h3>Dados da empresa</h3>
       <dl>
         <div><dt>Razão social</dt><dd>Marelétrica Instalações Elétricas e Hidráulicas – ME</dd></div>
@@ -303,7 +307,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--dline);padding-top:24px
 <footer>
   <div class="wrap">
     <div>
-      <a href="#" class="logo">Marelétrica</a>
+      <a href="#" class="logo"><img src="icone.png" alt="" width="40" height="25">Marelétrica</a>
       <p>Instalações elétricas, hidráulicas, pintura e alvenaria em Itapecerica da Serra e região</p>
     </div>
     <div><h4>Serviços</h4><p>Elétrica<br>Hidráulica e gás<br>Pintura<br>Alvenaria</p></div>
